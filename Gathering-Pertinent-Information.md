@@ -29,7 +29,18 @@ https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 It’s a manual coil winder for making coils, such as the coils to be soldered.It is useful in winding the antenna cablesmn
 
 ![preview](https://fabacademy.org/archives/2012/students/hopman.thomas/files/winder/Whathascome_files/coilwinder1.jpg)
+
+
 ![preview](https://3.imimg.com/data3/SB/KP/MY-3563104/automatic-coil-winding-machine-250x250.jpg)
+Here they added nylon bearings to the motor coupling side of the rotating shafts to reduce shaft wobble.
+This will also make the construction of the motor couplings less critical.
+Because of the large existing holes in the wood I used nylon spacers around the nylon bearings. I roughed up the nylon surfaces to be glued and used a 5 minute two part epoxy to bond the parts together and then to the plywood.
+
+![preview](http://www.alruqee.com/userfiles/image/RPD/repair%20and%20overhaul%20work%20shops/electric%20motor%20rewind%20and%20repair/coil%20winding%20equipment/AW-1%20Armature%20Winding%20Machine.jpg)
+The armature winding machine AW-1is a universal machine for winding a diverse range of armatures
+and coils. As the machine is simple to operate and quick to set to the various armature sizes, it is
+suitable not only for individual winding, but also for batch winding of armatures.
+The wire guiding device is simple and quick to set according to the armature diameter and the stack length, also for armatures with skewed slots
 
 
 ### Table1: Information collected by various sources
