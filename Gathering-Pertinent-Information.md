@@ -25,12 +25,12 @@ https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share
 https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 
 ### Some existing solutions
-![preview](https://i.ytimg.com/vi/GHr4xceHpQE/maxresdefault.jpg)
-It’s a manual coil winder for making coils, such as the coils to be soldered.It is useful in winding the antenna cablesmn
+![preview](https://image.made-in-china.com/202f0j00ANVQRPldZhgL/High-Precision-Coil-Winding-Machine-Servo-Tensioner.jpg)
+ 
+stable coil winding servo tensioner, the traditional passive way of feeding wires is replaced by the motor drive mode through changing the tension value of spring. This product has a stablilization system of feedback tension so as to realize the stabilization and equilibrium of tension automatically. And the tension is not affected by winding speed, winding cover, pulleys and felts, stable and easy to be adjusted.
 
-![preview](https://fabacademy.org/archives/2012/students/hopman.thomas/files/winder/Whathascome_files/coilwinder1.jpg)
-
-
+![preview](https://i.pinimg.com/236x/e7/0e/2d/e70e2d689fd63948c291adcd5e4b539d.jpg)
+In this machine 
 ![preview](https://3.imimg.com/data3/SB/KP/MY-3563104/automatic-coil-winding-machine-250x250.jpg)
 Here they added nylon bearings to the motor coupling side of the rotating shafts to reduce shaft wobble.
 This will also make the construction of the motor couplings less critical.
