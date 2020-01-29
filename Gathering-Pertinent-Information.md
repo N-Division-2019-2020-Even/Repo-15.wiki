@@ -30,6 +30,17 @@ https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 |Sl.no|Components or parts used|Mechanical/working principle identified|links|
 |-------|--------|--------|--------|
 |1|300 RPM gear motor, gears, strings, counter, wires, copper windings|Switch is connected to motor and motor is connected to gears with counter and this combination is connected to rotating part which coils the material| https://www.youtube.com/watch?v=pLotAKkUkww&feature=share|
+|2|Stepper motor, 3D printed part, bearing||https://www.youtube.com/watch?v=05jpsSEF_Qs&feature=share|
+|3|DVD drive, soldering stepper terminals, stepper motor slide, M6 net, wire guider, random plastic peace, M4 display, M3 drill, bearing, 20mm alu rod, 3mm shaft, bobbin gripper, 9V DC motor,0.96 OLED display ,sensor, rubber set, black surface for IR sensor, custom PCB||https://www.youtube.com/watch?v=FovKKOP4ps4&feature=share|
+|4|Stepper motor, Rotor, bearing support, slider assembly, tail slide assembly||https://www.youtube.com/watch?v=DXk5pb_VRA0&feature=share|
+|5|Bell bearing, wooden sticks, DPDT switch, motor, Battery, rubber||https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share|
+
+
+
+
+
+
+
 
 
 
