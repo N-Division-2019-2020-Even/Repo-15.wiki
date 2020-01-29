@@ -25,6 +25,12 @@ https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share
 https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 
 ### Some existing solutions
+![preview](https://i.ytimg.com/vi/GHr4xceHpQE/maxresdefault.jpg)
+It’s a manual coil winder for making coils, such as the coils to be soldered.It is useful in winding the antenna cablesmn
+
+![preview](https://fabacademy.org/archives/2012/students/hopman.thomas/files/winder/Whathascome_files/coilwinder1.jpg)
+![preview](https://3.imimg.com/data3/SB/KP/MY-3563104/automatic-coil-winding-machine-250x250.jpg)
+
 
 ### Table1: Information collected by various sources
 
