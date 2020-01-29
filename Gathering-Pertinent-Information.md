@@ -25,6 +25,7 @@ https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share
 https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 
 ### Some existing solutions
+
 ### Table1: Information collected by various sources
 
 |Sl.no|Components or parts used|Mechanical/working principle identified|links|
