@@ -35,14 +35,17 @@ https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 stable coil winding servo tensioner, the traditional passive way of feeding wires is replaced by the motor drive mode through changing the tension value of spring. This product has a stablilization system of feedback tension so as to realize the stabilization and equilibrium of tension automatically. And the tension is not affected by winding speed, winding cover, pulleys and felts, stable and easy to be adjusted.
 
 ![preview](https://i.pinimg.com/236x/e7/0e/2d/e70e2d689fd63948c291adcd5e4b539d.jpg)
+
 In this machine the winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on which the material is wound up. Often there are metal bars that travel through the center of the roll, and are shaped according to their intended purpose. A circular bar facilitates greater speed, while a square bar provides a greater potential for torque. Edge sensors are used to sense how full the center roll is. They are mounted on adjustable slides to accommodate many different widths, as the width increases as the center roll is filled. The sensitivity of the sensor depends on the required speed of operation.
 
 ![preview](https://3.imimg.com/data3/SB/KP/MY-3563104/automatic-coil-winding-machine-250x250.jpg)
+
 Here they added nylon bearings to the motor coupling side of the rotating shafts to reduce shaft wobble.
 This will also make the construction of the motor couplings less critical.
 Because of the large existing holes in the wood I used nylon spacers around the nylon bearings. I roughed up the nylon surfaces to be glued and used a 5 minute two part epoxy to bond the parts together and then to the plywood.
 
 ![preview](http://www.alruqee.com/userfiles/image/RPD/repair%20and%20overhaul%20work%20shops/electric%20motor%20rewind%20and%20repair/coil%20winding%20equipment/AW-1%20Armature%20Winding%20Machine.jpg)
+
 The armature winding machine AW-1is a universal machine for winding a diverse range of armatures
 and coils. As the machine is simple to operate and quick to set to the various armature sizes, it is
 suitable not only for individual winding, but also for batch winding of armatures.
