@@ -18,10 +18,15 @@ These automatic winding machine can be used to wind various types of wires such 
 ### What kind of information sources are to be searched?
 
 https://www.youtube.com/watch?v=pLotAKkUkww&feature=share
+
 https://www.youtube.com/watch?v=05jpsSEF_Qs&feature=share
+
 https://www.youtube.com/watch?v=FovKKOP4ps4&feature=share
+
 https://www.youtube.com/watch?v=DXk5pb_VRA0&feature=share
+
 https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share
+
 https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
 
 ### Some existing solutions
