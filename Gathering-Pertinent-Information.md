@@ -1,0 +1,35 @@
+### Need Statement
+
+Wire winded coils are used in motors, solenoids, inductors and many other electrical  equipment.
+Today, coil windings are no more preferred by labours. An industry which manufacturers such machines is interested in making ready a small demo machines.
+
+### Introduction
+
+### What is winding machine?
+
+A winding machine is a machine for wrapping sting, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc. Onto spool, bobbin, reel , etc.
+
+### Why there is a need of for winding machine? 
+
+They have the capability to deliver stable operation.
+They help to reduce the labour requirement for operation.
+These automatic winding machine can be used to wind various types of wires such as ac, dc data lines etc.
+
+### What kind of information sources are to be searched?
+
+https://www.youtube.com/watch?v=pLotAKkUkww&feature=share
+https://www.youtube.com/watch?v=05jpsSEF_Qs&feature=share
+https://www.youtube.com/watch?v=FovKKOP4ps4&feature=share
+https://www.youtube.com/watch?v=DXk5pb_VRA0&feature=share
+https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share
+https://www.youtube.com/watch?v=cLGtwNs7ofw&feature=share
+
+### Some existing solutions
+### Table1: Information collected by various sources
+
+|Sl.no|Components or parts used|Mechanical/working principle identified|links|
+|-------|--------|--------|--------|
+|1|300 RPM gear motor, gears, strings, counter, wires, copper windings|Switch is connected to motor and motor is connected to gears with counter and this combination is connected to rotating part which coils the material| https://www.youtube.com/watch?v=pLotAKkUkww&feature=share|
+
+
+
