@@ -1,3 +1,4 @@
+![FLOWCHART](flowchart.PNG)
 Functions
 1)	Holding the copper wire 
 2)	Entering the speed required
