@@ -1,4 +1,4 @@
-![FLOWCHART](flowchart.PNG)
+![FLOWCHART](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart.PNG)
 Functions
 1)	Holding the copper wire 
 2)	Entering the speed required
