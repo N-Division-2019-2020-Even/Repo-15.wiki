@@ -1,10 +1,38 @@
-
 ### Functions
+
+1. Turning the machine on using electricity.
+2. Input the no of turns.
+3. Display the inputted no of turns on the screen.
+4. Provision to increase or decrease the no of turns.
+5. Supplying of power to the motor.
+6. Rotational motion of the motor.
+7. Detecting the spool/Reel.
+8. Hold the spool/reel.
+9. Provide grip to the spool.
+10. Dectecting the reel containing thin copper wire.
+11. Providing proper tension to the copper wire.
+12. Rotating the spool using motor.
+13. Detecting the winded coil.
+14. Free the winded coil to be processed further.
+15. Switching all the components off.
+
+![FLOWCHART](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart.PNG)
+
+### Main Functions
+
 1)	Holding the copper wire 
 2)	Entering the speed required
 3)	Holding the object to be winded 
 4)	Rotating the copper wire on the object
 5)	Alarming system after completion
 
-![FLOWCHART](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart.PNG)
+### MORPHOLOGICAL CHART:
 
+|Function|Mean-1|Mean-2|Mean-3|Mean-4|
+|-----|------|-----|------|-------|
+|Rotation|Servo motor|DC motor|Brushless DC motor|stepper motor|
+|Sensing|passive infrared sensor|IR sensor|Ultra-sonic sensor|inductive proximity sensor|
+|Micro-controller|Arduino Uno|Arduino Nano|Lilypad Arduino|Arduino Mega|
+|Storing the wire|cone spool|Cylindrical spool|Reel|Thin spool|
+|Display|TFT LCD display|Dot matrix display|16X2 character|LCD display|5110 LCD display|
+|Mode of communication|WI-FI module|Buttons|application|Remote|
