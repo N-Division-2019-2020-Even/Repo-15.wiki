@@ -1,5 +1,14 @@
-###  Need statement
+##  Need statement
+### Automatic winding machine
+
 Wire winded coils are used in motors, solenoids, inductors and many other electrical equipments.Today, coil windings are no  more preferred by labours. Industrial machines are much efficient and fast in doing this job. An industry which manufactures such machines is interested in making ready a small scale demo machine. 
+
+|Sl.no|Team members|USN|
+|------|------|-------|
+|1|Suraj Baddi|01FE19BEC268|
+|2|Ganesh Benni|01FE19BEC281|
+|3|Shankar Uppar|01FE19BEC280|
+|4|Keerthi Rupangudi|01FE19BCS004|
 ### 1.1 Question and Answer
 
 |Question|Answer|Objective/Function/Constraint|
