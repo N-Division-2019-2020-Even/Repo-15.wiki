@@ -30,7 +30,7 @@
 
 |Function|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|------|-----|------|-------|
-|Rotation|Servo motor|DC motor|Brushless DC motor|stepper motor|
+|Rotation|Servo motor ![servo](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|DC motor  |Brushless DC motor|stepper motor|
 |Sensing|passive infrared sensor|IR sensor|Ultra-sonic sensor|inductive proximity sensor|
 |Micro-controller|Arduino Uno|Arduino Nano|Lilypad Arduino|Arduino Mega|
 |Storing the wire|cone spool|Cylindrical spool|Reel|Thin spool|
