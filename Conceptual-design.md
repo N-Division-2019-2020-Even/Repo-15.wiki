@@ -36,3 +36,9 @@
 |Storing the wire|cone spool ![cone](https://img0.etsystatic.com/067/0/7911272/il_570xN.798690876_gomw.jpg) |Cylindrical spool ![cylinderical](http://www.astroplast.de/img/content/product/AP_K1.jpg)|Reel ![reel](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/ElectricWireOnReel.JPG/1200px-ElectricWireOnReel.JPG)|Thin spool ![thin spool'](https://www.embroideries.com.au/assets/full/NG4581.406.jpg)|
 |Display|OLED display ![led](http://i.ebayimg.com/images/g/J4AAAOSw~bFWJFW3/s-l300.jpg)|Dot matrix display ![dot](http://i.ebayimg.com/images/i/160871005353-0-1/s-l1000.jpg)|LCD display ![lcd](https://i.ytimg.com/vi/eX60HCOwmy4/hqdefault.jpg)|5110 LCD display ![lc](https://5.imimg.com/data5/XB/VJ/MY-13062290/nokia-5110-lcd-display-module-500x500.jpg)|
 |Mode of communication|WI-FI module ![wifi](https://tse4.mm.bing.net/th?id=OIP._bCfQlbappkG6z1qvYMCagHaHa&pid=Api&P=0&w=300&h=300)|Buttons ![button](http://pimg.tradeindia.com/01965162/b/1/Electrical-Push-Buttons.jpg)|Bluetooth ![bluetooth](https://i.ebayimg.com/images/i/251886755046-0-1/s-l1000.jpg)|Manually|
+
+### Design
+
+### Design 1
+
+
