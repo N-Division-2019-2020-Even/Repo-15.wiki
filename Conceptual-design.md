@@ -30,7 +30,7 @@
 
 |Function|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|------|-----|------|-------|
-|Rotation|Servo motor ![servo](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|DC motor  |Brushless DC motor|stepper motor|
+|Rotation|Servo motor ![servo](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)|DC motor http://i.ebayimg.com/images/i/281709270522-0-1/s-l1000.jpg |Brushless DC motor https://www.omc-stepperonline.com/image/cache/catalog/BLDC/24v-4000rpm-0188nm-78w-57a-42x42x79mm-brushless-dc-motor-660-1000x1000.jpg |stepper motor http://i.ebayimg.com/images/i/282081867798-0-1/s-l1000.jpg |
 |Sensing|passive infrared sensor|IR sensor|Ultra-sonic sensor|inductive proximity sensor|
 |Micro-controller|Arduino Uno|Arduino Nano|Lilypad Arduino|Arduino Mega|
 |Storing the wire|cone spool|Cylindrical spool|Reel|Thin spool|
