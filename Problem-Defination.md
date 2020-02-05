@@ -56,7 +56,7 @@ Prepare a list of design objectives
 
 **Problem Definition version 1.2**
 
-Design a semi-automatic winding machine, which is able to accurately wind the copper wire in horizontal direction it should be portable and made user-friendly in nature. This machine is mainly for indoor usage. Machine must made as light as possible and the volume should not exceed the volume of 6 cubic feet , should be able to wound 40 wounds per minute, the machine should be built as soon as possible and it should be to work for 3 hrs continuously. The material used to build must be user friendly and non-toxic. The budget to build should not exceed Rs. 4000. 
+Design a semi-automatic winding machine, which is able to accurately wind the copper wire in horizontal direction it should be portable and made user-friendly in nature. This machine is mainly for indoor usage. Machine must made as light as possible and the volume should not exceed the volume of 6 cubic feet , should be able to wound 40 wounds per minute, the machine should be built as soon as possible and it should be to work for 3 hrs continuously. The budget to build should not exceed Rs. 4000. 
 
 ### 1.5 Establish Functions 
 
@@ -75,8 +75,8 @@ Prepare a list of design functions
 **Problem Definition version 1.3**
 
 Design a semi-automatic winding machine, which is able to accurately wind the copper wire in horizontal direction it should be portable and made user-friendly in nature. 
-This machine is mainly for indoor usage Machine must made as light as possible and the volume should not exceed the volume of 6 cubic feets should be able to wound 40 wounds per minute, the machine should be built as soon as possible and it should be to work for 3 hrs continuously. 
-The material used to build must be user friendly and non-toxic. The budget to build should not exceed Rs. 4000.This machine will use copper wire to wind and it is not necessary to count the number of windings. As this is only built for winding purpose so there is no need to unwind. The speed at which the winding takes place should be set manually and it should indicate after the winding is complete by lightning system.  
+This machine is mainly for indoor usage Machine must made as light as possible and the volume should not exceed the volume of 6 cubic feets should be able to wound 40 wounds per minute, the machine should be built as soon as possible and it should be to work for 3 hrs continuously.  
+The budget to build should not exceed Rs. 4000.This machine will use copper wire to wind and it is not necessary to count the number of windings. As this is only built for winding purpose so there is no need to unwind. The speed at which the winding takes place should be set manually and it should indicate after the winding is complete by lightning system.  
 
 
 
