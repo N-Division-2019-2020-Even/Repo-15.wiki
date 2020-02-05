@@ -40,5 +40,9 @@
 ### Design
 
 ### Design 1
+![image](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/WhatsApp%20Image%202020-02-04%20at%208.59.10%20PM.jpeg)
+
+### Design 2
+
 
 
