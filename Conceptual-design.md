@@ -1,5 +1,5 @@
 
-Functions
+### Functions
 1)	Holding the copper wire 
 2)	Entering the speed required
 3)	Holding the object to be winded 
