@@ -5,16 +5,13 @@
 3. Display the inputted no of turns on the screen.
 4. Provision to increase or decrease the no of turns.
 5. Supplying of power to the motor.
-6. Rotational motion of the motor.
-7. Detecting the spool/Reel.
-8. Hold the spool/reel.
-9. Provide grip to the spool.
-10. Dectecting the reel containing thin copper wire.
-11. Providing proper tension to the copper wire.
-12. Rotating the spool using motor.
-13. Detecting the winded coil.
-14. Free the winded coil to be processed further.
-15. Switching all the components off.
+6. Detecting the spool/Reel.
+7. Hold the spool/reel.
+8. Provide grip to the spool.
+9. Dectecting the reel containing thin copper wire.
+10. Rotating the spool using motor.
+11. Detecting the winded coil.
+12. Switching all the components off.
 
 ![FLOWCHART](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart.PNG)
 
