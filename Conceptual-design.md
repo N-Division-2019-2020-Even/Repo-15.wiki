@@ -13,7 +13,7 @@
 11. Detecting the winded coil.
 12. Switching all the components off.
 
-![FLOWCHART](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart.PNG)
+
 
 ### Main Functions
 
