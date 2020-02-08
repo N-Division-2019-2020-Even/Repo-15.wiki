@@ -20,9 +20,8 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |How do you want to set the speed?|Speed setting should be manual|Function|
 |What should be the maximum weight of Machine?|Less than 3kgs|Constraint|
 |What is the dimension of the room where the machine would be installed?|Dimensions : 2 ft X 2 ft X 2 ft|Constraint|
-|How much wounds do you want to wound in one minute?|We want to wound 40wounds per minute|Constraint|
+|How much wounds do you want to wound in one minute?|We want to wound 20 wounds per minute|Constraint|
 |What features are expected?|It should indicate after winding is complete.|Function|
-|Is it for indoor or outdoor usage?|It is for indoor usage|Objective|
 |Do want an alarming system or lightning system?|Lightning system|Function|
 
 ### 1.2 Basic Survey Requirements
