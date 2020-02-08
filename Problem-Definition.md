@@ -14,7 +14,6 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |Question|Answer|Objective/Function/Constraint|
 |---------|------|--------|
 |Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective|
-|Which type wires do need to wound?|We will use Copper wire|Objective|
 |What is the budget of your product?|Rs 4000/-|Constraint|
 |Machine should be fixed or portable?|The Machine should be portable|Objective|
 |How do you want to set the speed?|Speed setting should be manual|Function|
@@ -29,9 +28,9 @@ Wire winded coils are used in motors, solenoids, inductors and many other electr
 |Observations from surveys|Requirements|
 |--------|---------|
 |1.Weight of machine|It should be easy to carry and portable|
-|2.Number of operations|The machine should work fine for atleast 8-10 attempts|
+|2.Number of operations|The machine should work fine for at-least 8-10 attempts|
 |3.Cost|Machine should be built with minimum budget|
-|4.Number of winding required to wind|The machine should be able to wind 40 winding per minute|
+|4.Number of winding required to wind|The machine should be able to wind 20 winding per minute|
 
 ### 1.3 Identifying Client's Objectives 
 Prepare a list of design objectives
