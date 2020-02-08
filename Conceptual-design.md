@@ -17,7 +17,7 @@
 ![flowchart](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/flowchart%201.PNG)
 
 ### Function Clustering
-
+![cd1](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/capture1.PNG)
 ### Main Functions
 
 1)	Holding the copper wire 
