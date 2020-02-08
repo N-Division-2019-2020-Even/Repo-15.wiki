@@ -45,16 +45,18 @@
 ![cd2](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/cd%202.jpeg)
 ### Design 3
 ![cd3](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/cd%203.jpeg)
+### Design 4
+
 
 
 
 |Objectives|WEIGHTAGE|
 |------|------|
-|Saftey||
-|Ease Of Use||
-|Portability||
-|Use of Standard Parts||
-|Cost||
+|Accurate Winding|10|
+|Ease Of Use|9|
+|Portability|7|
+|Use of Standard Parts|6|
+|Cost|5|
 
 ### PUGH Chart
 
@@ -62,7 +64,7 @@
 |--|--|--|--|--|--|
 |Accurate winding|10|++|DATUM||-|
 |Ease of Use|9|-|DATUM||++|
-|Protability|7|-|DATUM||++|
+|Portability|7|-|DATUM||++|
 |Use of standard parts|6|-|DATUM||+|
 |+SCORE||8|5|0|11|
 |-SCORE||6|10|0|4|
@@ -73,22 +75,22 @@
 ### JUSTIFICATION
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
-|1|Safety||IT IS LIGHT AND EASY TO CARRY|
-||Ease Of Use||LESS USE OF STANDARD PARTS|
-||Portability||MORE LABOUR WORK IS INVOLVED|
-||Use Of Standard Parts||SINCE NO STANDARD PARTS ARE USED IT IS LESS LIKELY TO LAST LONGER|
-||Cost||SINCE NO STANDARD PARTS ARE USED IT IS LESS LIKELY TO LAST LONGER|
-|2|Safety||IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
-||Ease Of Use||STANDARD PARTS ARE USED |
-||Portability||IT HAS A CONVEYER BELT WHICH MAKES WORK EASY|
-||Use Of Standard Parts|IT IS NOT SYSTEMATIC AND LUBRICATION IS NEEDED VERY OFTENLY|
-||Cost||SINCE NO STANDARD PARTS ARE USED IT IS LESS LIKELY TO LAST LONGER|
-|3|Safety||IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
-||Ease Of Use||STANDARD PARTS ARE USED |
-||Portability||IT HAS A CONVEYER BELT WHICH MAKES WORK EASY|
-||Use Of Standard Parts|IT IS NOT SYSTEMATIC AND LUBRICATION IS NEEDED VERY OFTENLY|
-||Cost||SINCE NO STANDARD PARTS ARE USED IT IS LESS LIKELY TO LAST LONGER|
-|4|Safety||IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
+|1|Accurate Winding|10|Accuracy is less compared to datum|
+||Ease Of Use|9|It doesnt have display to provide information and no speed setting|
+||Portability|7|It portable as that of datum|
+||Use Of Standard Parts|6|The standard parts are difficult to find|
+||Cost|5|The cost required is less than the datum|
+|2|Accurate Winding|10|Winding is accurate as datum but requires more complexity|
+||Ease Of Use|9|It is easy to use but has complex parts built in it|
+||Portability|7|It is difficult to shift the machine as the parts used are bit heavy|
+||Use Of Standard Parts|6|The parts used in building the design is Detailed|
+||Cost|5|The cost in building this machine is high as we use different functions|
+|3|Accurate Winding|10|There is a sliding stick which helps in accurate winding and doesnt cross the area of spool|
+||Ease Of Use|9| Ease Of Use is due to advance settings like on/off button and displays and require no human energy|
+||Portability||The machine is smaller in size and can be portable|
+||Use Of Standard Parts|The parts are easily available in market|
+||Cost||The cost required is sufficient|
+|4|Accurate Windings||IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
 ||Ease Of Use||STANDARD PARTS ARE USED |
 ||Portability||IT HAS A CONVEYER BELT WHICH MAKES WORK EASY|
 ||Use Of Standard Parts|IT IS NOT SYSTEMATIC AND LUBRICATION IS NEEDED VERY OFTENLY|
