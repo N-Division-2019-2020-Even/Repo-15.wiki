@@ -60,13 +60,13 @@
 
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
-|Safety|4|++|DATUM||-|
-|Ease of Use|3|-|DATUM||++|
-|Protability|2|-|DATUM||++|
-|Use of standard parts|1|-|DATUM||+
-|+SCORE|0|8|5|0|11|
-|-SCORE|0|6|10|0|4|
-|TOTAL|0|2|-5|0|7|
+|Accurate winding|10|++|DATUM||-|
+|Ease of Use|9|-|DATUM||++|
+|Protability|7|-|DATUM||++|
+|Use of standard parts|6|-|DATUM||+|
+|+SCORE||8|5|0|11|
+|-SCORE||6|10|0|4|
+|TOTAL||2|-5|0|7|
 
 ## *The best concept selected is _ _
 
