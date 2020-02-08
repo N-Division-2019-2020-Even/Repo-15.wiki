@@ -50,6 +50,7 @@
 
 
 
+
 |Objectives|WEIGHTAGE|
 |------|------|
 |Accurate Winding|10|
