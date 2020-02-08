@@ -72,7 +72,7 @@
 |-SCORE|-55|-35|10|0|-32|
 |TOTAL|-55|-35|-5|0|-28|
 
-## *The best concept selected is _ _
+## *The best concept selected is _Design 3 _
 
 ### JUSTIFICATION
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
@@ -81,7 +81,6 @@
 ||Ease Of Use|9|It doesnt have display to provide information and no speed setting|
 ||Portability|7|It portable as that of datum|
 ||Use Of Standard Parts|0|The standard parts are difficult to find|
-
 |2|Accurate Winding|0|Winding is accurate as datum but requires more complexity|
 ||Ease Of Use|9|It is easy to use but has complex parts built in it|
 ||Portability|0|It is difficult to shift the machine as the parts used are bit heavy|
