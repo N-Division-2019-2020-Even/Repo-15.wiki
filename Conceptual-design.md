@@ -42,6 +42,8 @@
 ![cd1](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/cd%201.jpeg)
 
 ### Design 2
+![cd2](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/cd%202.jpeg)
+
 
 
 |Objectives|WEIGHTAGE|
