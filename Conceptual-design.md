@@ -39,13 +39,6 @@
 ### Design
 
 ### Design 1
-![image](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/WhatsApp%20Image%202020-02-04%20at%208.59.10%20PM.jpeg)
-
-### Design 2
-![design 2](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/WhatsApp%20Image%202020-02-04%20at%2010.26.09%20PM.jpeg)
-
-### Design 3
-![3](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/WhatsApp%20Image%202020-02-05%20at%2012.01.15%20PM.jpeg)
 
 
 |Objectives|WEIGHTAGE|
