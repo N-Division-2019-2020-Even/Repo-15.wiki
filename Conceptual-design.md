@@ -60,10 +60,10 @@
 
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
-|Safety|4|++|--|DATUM|-|
-|Ease of Use|3|-|+|DATUM|++|
-|Protability|2|-|+|DATUM|++|
-|Use of standard parts|1|-|--|DATUM|+
+|Safety|4|++|DATUM||-|
+|Ease of Use|3|-|DATUM||++|
+|Protability|2|-|DATUM||++|
+|Use of standard parts|1|-|DATUM||+
 |+SCORE|0|8|5|0|11|
 |-SCORE|0|6|10|0|4|
 |TOTAL|0|2|-5|0|7|
