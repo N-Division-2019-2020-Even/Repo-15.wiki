@@ -67,10 +67,10 @@
 |Accurate winding|10|--|0|Datum|0|
 |Ease of Use|9|+|-|Datum|--|
 |Portability|7|0|--|Datum|--|
-|Use of standard parts|6|-||Datum|+|
-|+SCORE||8|5|0|11|
-|-SCORE||6|10|0|4|
-|TOTAL||2|-5|0|7|
+|Use of standard parts|6|-|--|Datum|+|
+|+SCORE|0|0|0|0|6|
+|-SCORE|-55|-35|10|0|-32|
+|TOTAL|-55|-35|-5|0|-28|
 
 ## *The best concept selected is _ _
 
