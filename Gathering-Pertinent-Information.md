@@ -62,6 +62,17 @@ The wire guiding device is simple and quick to set according to the armature dia
 |4|Stepper motor, Rotor, bearing support, slider assembly, tail slide assembly|The mechanism is such that it uses to motors in which one is used to rotate the object which has to be wind and other one moves the copperspool in a the linear direction of the object so that in could wind the copper wire in the correct cylindrical way.|https://www.youtube.com/watch?v=DXk5pb_VRA0&feature=share|
 |5|Bell bearing, wooden sticks, DPDT switch, motor, Battery, rubber|In this video he uses a simple structure made from the card.The adjustment is such that the cardboard is fixed with the bearings on two opposite sides and the rods are attached to the bearings.One rod consists of copper wire and other of the holder spool.The motor is placed at the center and connected to both the rods using a belt.|https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share|
 
+### COST ESTIMATION FOR THE AVAILABLE SOLUTION:
+ITEM	COST
+|ARDUINO MEGA|600|
+|STEPPER MOTOR|1000|
+|MOTOR DRIVER BOARD|130|
+|COUPLERS|250|
+|LINEAR BEARINGS|450|
+DISPLAY	|180|
+|WOODEN BOARD,ALL STATIONARY PARTS|100|
+|Total|2800(approx.)|
+
 
 
 
