@@ -64,10 +64,10 @@
 
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
-|Accurate winding|10|++|DATUM||-|
-|Ease of Use|9|-|DATUM||++|
-|Portability|7|-|DATUM||++|
-|Use of standard parts|6|-|DATUM||+|
+|Accurate winding|10|--|0|Datum|0|
+|Ease of Use|9|+|-|Datum|--|
+|Portability|7|0|--|Datum|--|
+|Use of standard parts|6|-||Datum|+|
 |+SCORE||8|5|0|11|
 |-SCORE||6|10|0|4|
 |TOTAL||2|-5|0|7|
