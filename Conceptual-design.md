@@ -77,26 +77,24 @@
 ### JUSTIFICATION
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |--|--|--|--|
-|1|Accurate Winding|10|Accuracy is less compared to datum|
+|1|Accurate Winding|-20|Accuracy is less compared to datum|
 ||Ease Of Use|9|It doesnt have display to provide information and no speed setting|
 ||Portability|7|It portable as that of datum|
-||Use Of Standard Parts|6|The standard parts are difficult to find|
-||Cost|5|The cost required is less than the datum|
-|2|Accurate Winding|10|Winding is accurate as datum but requires more complexity|
+||Use Of Standard Parts|0|The standard parts are difficult to find|
+
+|2|Accurate Winding|0|Winding is accurate as datum but requires more complexity|
 ||Ease Of Use|9|It is easy to use but has complex parts built in it|
-||Portability|7|It is difficult to shift the machine as the parts used are bit heavy|
-||Use Of Standard Parts|6|The parts used in building the design is Detailed|
-||Cost|5|The cost in building this machine is high as we use different functions|
-|3|Accurate Winding|10|There is a sliding stick which helps in accurate winding and doesnt cross the area of spool|
-||Ease Of Use|9| Ease Of Use is due to advance settings like on/off button and displays and require no human energy|
-||Portability||The machine is smaller in size and can be portable|
-||Use Of Standard Parts|The parts are easily available in market|
-||Cost||The cost required is sufficient|
-|4|Accurate Windings||IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
-||Ease Of Use||STANDARD PARTS ARE USED |
-||Portability||IT HAS A CONVEYER BELT WHICH MAKES WORK EASY|
-||Use Of Standard Parts|IT IS NOT SYSTEMATIC AND LUBRICATION IS NEEDED VERY OFTENLY|
-||Cost||SINCE NO STANDARD PARTS ARE USED IT IS LESS LIKELY TO LAST LONGER|
+||Portability|0|It is difficult to shift the machine as the parts used are bit heavy|
+||Use Of Standard Parts|-6|The parts used in building the design is Detailed|
+|3|Accurate Winding|Datum|There is a sliding stick which helps in accurate winding and doesnt cross the area of spool|
+||Ease Of Use|Datum| Ease Of Use is due to advance settings like on/off button and displays and require no human energy|
+||Portability|Datum|The machine is smaller in size and can be portable|
+||Use Of Standard Parts|Datum|The parts are easily available in market|
+|4|Accurate Windings|0|IT IS STATIONARY AND BIGGER MACHINE WHICH CANNOT BE CARRIED|
+||Ease Of Use|-8|STANDARD PARTS ARE USED |
+||Portability|-14|IT HAS A CONVEYER BELT WHICH MAKES WORK EASY|
+||Use Of Standard Parts|+6|IT IS NOT SYSTEMATIC AND LUBRICATION IS NEEDED VERY OFTENLY|
+
 
 
 
