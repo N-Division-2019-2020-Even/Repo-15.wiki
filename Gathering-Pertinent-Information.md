@@ -63,7 +63,8 @@ The wire guiding device is simple and quick to set according to the armature dia
 |5|Bell bearing, wooden sticks, DPDT switch, motor, Battery, rubber|In this video he uses a simple structure made from the card.The adjustment is such that the cardboard is fixed with the bearings on two opposite sides and the rods are attached to the bearings.One rod consists of copper wire and other of the holder spool.The motor is placed at the center and connected to both the rods using a belt.|https://www.youtube.com/watch?v=K8rCz-_9qYI&feature=share|
 
 ### COST ESTIMATION FOR THE AVAILABLE SOLUTION:
-ITEM	COST
+|ITEM|COST|
+|------|-----|
 |ARDUINO MEGA|600|
 |STEPPER MOTOR|1000|
 |MOTOR DRIVER BOARD|130|
