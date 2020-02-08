@@ -69,8 +69,8 @@
 |Portability|7|0|--|Datum|--|
 |Use of standard parts|6|-|--|Datum|+|
 |+SCORE|0|+9|0|0|6|
-|-SCORE|-55|-35|10|0|-32|
-|TOTAL|-55|-26|-5|0|-28|
+|-SCORE|0|-35|-35|0|-32|
+|TOTAL|0|26|-35|0|-26|
 
 ## *The best concept selected is _Design 3 _
 
