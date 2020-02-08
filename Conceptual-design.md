@@ -68,9 +68,9 @@
 |Ease of Use|9|+|-|Datum|--|
 |Portability|7|0|--|Datum|--|
 |Use of standard parts|6|-|--|Datum|+|
-|+SCORE|0|0|0|0|6|
+|+SCORE|0|+9|0|0|6|
 |-SCORE|-55|-35|10|0|-32|
-|TOTAL|-55|-35|-5|0|-28|
+|TOTAL|-55|-26|-5|0|-28|
 
 ## *The best concept selected is _Design 3 _
 
