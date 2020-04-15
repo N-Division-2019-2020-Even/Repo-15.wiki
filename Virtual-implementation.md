@@ -2,3 +2,8 @@
 
 
 ### CIRCUIT DIAGRAM
+
+![alt](https://github.com/N-Division-2019-2020-Even/Repo-15/blob/master/IMG_20200415_173713.jpg)
+
+### FLOWCHART
+
