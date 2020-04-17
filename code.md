@@ -15,6 +15,7 @@ void setup()
 {
   
   pinMode(IRSensor,INPUT);
+
   pinMode(LED,OUTPUT);
  
  
@@ -33,7 +34,8 @@ void loop()
 
  }
 
- else               // if copper wire detected 
+ else 
+              // if copper wire detected 
  {
 
   digitalWrite(LED,HIGH);   // LED turns on
@@ -41,6 +43,7 @@ void loop()
   digitalWrite((motorpin,HIGH);     //motor starts to rotate
 
     for (pos = 0; pos <= 180; pos += 1) 
+
 {          
                                              // servo starts too and fro motion 
     myservo.write(pos); 
@@ -48,7 +51,9 @@ void loop()
     delay(15);                      
 
   }
+
   for (pos = 180; pos >= 0; pos -= 1) 
+
 { 
 
     myservo.write(pos);              
