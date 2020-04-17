@@ -26,7 +26,8 @@ void loop()
 
  int statusSensor=digitalRead(IRSensor);
 
- if(statusSensor==1) // if copper wire not detected
+ if(statusSensor==1)                       // if copper wire not detected
+
 
  {
 
@@ -36,16 +37,20 @@ void loop()
 
  else 
               // if copper wire detected 
+
  {
 
   digitalWrite(LED,HIGH);   // LED turns on
 
+
   digitalWrite((motorpin,HIGH);     //motor starts to rotate
+
 
     for (pos = 0; pos <= 180; pos += 1) 
 
 {          
                                              // servo starts too and fro motion 
+
     myservo.write(pos); 
              
     delay(15);                      
