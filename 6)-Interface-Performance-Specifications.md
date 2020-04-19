@@ -35,15 +35,15 @@
 |spatial interaction|thread runs in only one direction|-|
 
 
-|Thread winding unit|Thread holding unit|Thread Angle adjusting unit|
+|Thread winding unit|Thread holding unit|Angle adjusting unit|
 |-------------------------|--------------------------|--------------------------|
 |material interaction|Thread|-|
-|data interaction|after completion of winding thread is cut by servo motor rotating to and fro from 0 to 180 degrees|-|
+|data interaction|Angle is adjusted by servo motor for to and fro motion|-|
 |spatial interaction|Thread|-|
 
 |Angle Adjusting unit|Thread winding unit|Thread holding unit|
 |---------------------------|------------------|----------------|
 |material interaction|-|-|
-|data interaction|after completion of winding thread cutting takes place by servo motor which rotates from 0 to 180 degrees|-|
+|data interaction|Angle is adjusted by servo motor for to and fro motion|-|
 |spatial interaction|-|-|
  
