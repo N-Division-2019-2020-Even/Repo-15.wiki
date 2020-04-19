@@ -8,22 +8,19 @@
 
 ## Interface performance specifications
 
-|Wire handling unit||
-|------------|-----------|
-|Material interaction|Yes|
-|Data interaction|Yes|
-|Spatial interaction|No|
+|Thread holding unit|Thread winding unit|
+|-----------------|-----------------------|
+|material interaction|yes|
+|data interaction|yes|
+|spatial interaction|yes|
 
 
-|Spool handling unit||
-|------------|-----------|
-|Material interaction|Yes|
-|Data interaction|No|
-|Spatial interaction|No|
+|Thread winding unit|Thread holding unit|
+|material interaction|yes|	
+|data interaction|no|
+|spatial interaction|yes|
 
-
-|Angle adjusting unit||
-|------------|-----------|
-|Material interaction|Yes|
-|Data interaction|Yes|
-|Spatial interaction|No|
+|Angle adjusting unit|Thread winding unit|Thread holding unit|
+|material interaction|yes|yes|
+|data interaction|yes|yes|
+|spatial interaction|no|no|
