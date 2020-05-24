@@ -69,7 +69,7 @@
 |Use of standard parts|6|0|Datum|--|+|
 |+SCORE|0|0|+9|0|6|
 |-SCORE|0|0|-35|-35|-32|
-|TOTAL|0|0|26|-35|-26|
+|TOTAL|0|0|-26|-35|-26|
 
 ## *The best concept selected is _Design 1_
 
