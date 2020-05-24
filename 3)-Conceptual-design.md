@@ -71,7 +71,7 @@
 |-SCORE|0|-35|0|-35|-32|
 |TOTAL|0|26|0|-35|-26|
 
-## *The best concept selected is _Design 2_
+## *The best concept selected is _Design 1_
 
 ### JUSTIFICATION
 |DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
